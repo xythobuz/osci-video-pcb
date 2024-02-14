@@ -1850,7 +1850,7 @@
   (symbol (lib_id "jlc:AV-5") (at 41.91 88.9 90) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 49bb8110-180b-41fb-83d8-1e832845c8fd)
-    (property "Reference" "U5" (at 36.83 95.25 90)
+    (property "Reference" "Y2" (at 36.83 95.25 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Composite-In" (at 36.83 83.82 90)
@@ -1870,7 +1870,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U5") (unit 1)
+          (reference "Y2") (unit 1)
         )
       )
     )
@@ -1879,7 +1879,7 @@
   (symbol (lib_id "jlc:AV-5") (at 120.65 49.53 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 504c3d54-56b7-4a86-bd0f-19f5b753b218)
-    (property "Reference" "U6" (at 114.3 44.45 90)
+    (property "Reference" "Y3" (at 114.3 44.45 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Z-Out" (at 125.73 44.45 90)
@@ -1899,7 +1899,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U6") (unit 1)
+          (reference "Y3") (unit 1)
         )
       )
     )
@@ -1937,7 +1937,7 @@
   (symbol (lib_id "jlc:XY300V-A-5_0-2P") (at 57.15 64.77 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 57d278be-cf0c-460a-855a-41c96442811b)
-    (property "Reference" "U16" (at 57.15 55.88 0)
+    (property "Reference" "Y1" (at 57.15 55.88 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "Power-In" (at 57.15 58.42 0)
@@ -1957,7 +1957,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U16") (unit 1)
+          (reference "Y1") (unit 1)
         )
       )
     )
@@ -2024,7 +2024,7 @@
   (symbol (lib_id "jlc:CD1E106MC9BER2F100") (at 88.9 86.36 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 5f69b6a3-6f75-4baa-a43c-1a3daef00748)
-    (property "Reference" "U9" (at 88.9 80.01 0)
+    (property "Reference" "C10" (at 88.9 80.01 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "10u" (at 88.9 82.55 0)
@@ -2044,7 +2044,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U9") (unit 1)
+          (reference "C10") (unit 1)
         )
       )
     )
@@ -2082,7 +2082,7 @@
   (symbol (lib_name "152EC0410_1") (lib_id "jlc:152EC0410") (at 240.03 132.08 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 75e24f31-c21b-48b1-a49d-03471f8672bf)
-    (property "Reference" "U15" (at 242.57 130.8099 90)
+    (property "Reference" "C6" (at 242.57 130.8099 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "100u" (at 242.57 133.3499 90)
@@ -2102,7 +2102,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U15") (unit 1)
+          (reference "C6") (unit 1)
         )
       )
     )
@@ -2111,7 +2111,7 @@
   (symbol (lib_id "jlc:450BXC1MEFC8X11_5") (at 229.87 119.38 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 776d9683-3491-4d33-9973-c97bedc89c03)
-    (property "Reference" "U14" (at 229.87 113.03 0)
+    (property "Reference" "C7" (at 229.87 113.03 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1u" (at 229.87 115.57 0)
@@ -2131,7 +2131,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U14") (unit 1)
+          (reference "C7") (unit 1)
         )
       )
     )
@@ -2140,7 +2140,7 @@
   (symbol (lib_name "152EC0410_1") (lib_id "jlc:152EC0410") (at 217.17 71.12 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 79813a3d-fc80-43bf-bd44-6d0298cfdf74)
-    (property "Reference" "U13" (at 219.71 69.8499 90)
+    (property "Reference" "C8" (at 219.71 69.8499 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "100u" (at 219.71 72.3899 90)
@@ -2160,7 +2160,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U13") (unit 1)
+          (reference "C8") (unit 1)
         )
       )
     )
@@ -2340,7 +2340,7 @@
   (symbol (lib_id "jlc:152EC0410") (at 167.64 71.12 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid a3b79abd-d899-463a-b01b-f8bdcdeb7d2a)
-    (property "Reference" "U10" (at 170.18 69.8499 90)
+    (property "Reference" "C9" (at 170.18 69.8499 90)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "100u" (at 170.18 72.3899 90)
@@ -2360,7 +2360,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U10") (unit 1)
+          (reference "C9") (unit 1)
         )
       )
     )
@@ -2369,7 +2369,7 @@
   (symbol (lib_id "jlc:MF1_4W-82Ω±1%_T52") (at 157.48 71.12 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid b6297a12-f721-4426-8866-1efe364d64f8)
-    (property "Reference" "U4" (at 160.02 69.85 90)
+    (property "Reference" "R13" (at 160.02 69.85 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "82R" (at 160.02 72.39 90)
@@ -2389,7 +2389,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U4") (unit 1)
+          (reference "R13") (unit 1)
         )
       )
     )
@@ -2398,7 +2398,7 @@
   (symbol (lib_id "jlc:BC557B_C713617") (at 203.2 111.76 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid b71591a7-d778-406b-970e-20bc239316fe)
-    (property "Reference" "U12" (at 204.47 110.49 0)
+    (property "Reference" "U3" (at 204.47 110.49 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "BC557B" (at 204.47 113.03 0)
@@ -2419,7 +2419,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U12") (unit 1)
+          (reference "U3") (unit 1)
         )
       )
     )
@@ -2486,7 +2486,7 @@
   (symbol (lib_id "jlc:AV-5") (at 261.62 116.84 270) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c0b39bdd-736c-4fe1-a25a-36c92e80a0d7)
-    (property "Reference" "U8" (at 266.7 110.49 90)
+    (property "Reference" "Y5" (at 266.7 110.49 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "Y-Out" (at 266.7 121.92 90)
@@ -2506,7 +2506,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U8") (unit 1)
+          (reference "Y5") (unit 1)
         )
       )
     )
@@ -2515,7 +2515,7 @@
   (symbol (lib_id "jlc:AV-5") (at 184.15 49.53 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c8324d96-e5d2-460d-ba1e-e6630f1138f9)
-    (property "Reference" "U7" (at 177.8 44.45 90)
+    (property "Reference" "Y4" (at 177.8 44.45 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "X-Out" (at 189.23 44.45 90)
@@ -2535,7 +2535,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U7") (unit 1)
+          (reference "Y4") (unit 1)
         )
       )
     )
@@ -2573,7 +2573,7 @@
   (symbol (lib_id "jlc:RN_2WS_22R_F_T_B_A1") (at 113.03 133.35 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid cfb0c90a-76f7-48df-9454-8c4ebbd36daf)
-    (property "Reference" "U3" (at 115.57 132.08 90)
+    (property "Reference" "R11" (at 115.57 132.08 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "22R" (at 115.57 134.62 90)
@@ -2593,7 +2593,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U3") (unit 1)
+          (reference "R11") (unit 1)
         )
       )
     )
@@ -2761,7 +2761,7 @@
   (symbol (lib_id "jlc:MFR-25FTE52-100K") (at 177.8 71.12 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid fecccea8-f104-4198-a840-b8e7097e3e2b)
-    (property "Reference" "U11" (at 180.34 69.85 90)
+    (property "Reference" "R12" (at 180.34 69.85 90)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Value" "100K" (at 180.34 72.39 90)
@@ -2781,7 +2781,7 @@
     (instances
       (project "osci-video"
         (path "/b55e0164-5a1f-4383-81f7-ffdb0299d4dd"
-          (reference "U11") (unit 1)
+          (reference "R12") (unit 1)
         )
       )
     )

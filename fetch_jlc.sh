@@ -18,7 +18,7 @@
 # | PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 (or any later version)      |
 # | for applicable conditions.                                                   |
 # |                                                                              |
-# | Source location: https://github.com/drinkrobotics/dispensy                   |
+# | Source location: https://git.xythobuz.de/thomas/osci-video-pcb               |
 # |                                                                              |
 # | As per CERN-OHL-S v2 section 4, should You produce hardware based on this    |
 # | source, You must where practicable maintain the Source Location visible      |
